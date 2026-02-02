@@ -1,0 +1,22 @@
+sources:
+  - name: dev 
+    database: testdb 
+    schema: testch
+    tables:
+      - name: epd
+        identifier: employee_pd
+  - name: dev2
+    database: devdb 
+    schema: devsch
+    tables:
+      - name: tr_customer_dim
+      - name: tr_stg_customer
+      
+models:
+  - name: dbt_valid_employee
+    columns: 
+      - name: eid
+        tests: 
+          - not_null
+          - check_value
+
