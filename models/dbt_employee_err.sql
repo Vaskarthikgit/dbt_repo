@@ -1,1 +1,1 @@
-select * from employee_err
+select * from employee_err where eid like '1%'
